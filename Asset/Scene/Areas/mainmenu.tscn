@@ -1,0 +1,113 @@
+[gd_scene load_steps=7 format=3 uid="uid://djuvucdfkaixd"]
+
+[ext_resource type="Script" uid="uid://b2anm2lm0g38v" path="res://Asset/Scene/Areas/mainmenu.gd" id="1_a0v0d"]
+[ext_resource type="AudioStream" uid="uid://cmk3fpt2nwdb" path="res://Asset/MP3/Oompa Loompa.mp3" id="2_2muur"]
+[ext_resource type="Texture2D" uid="uid://d2p8ibjxwwu52" path="res://Asset/Sprites/mainmenu.png" id="2_lcbxb"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_lcbxb"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2muur"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_sj461"]
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_a0v0d")
+
+[node name="Music" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("2_2muur")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -139.0
+offset_top = -444.0
+offset_right = 147.0
+offset_bottom = 444.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_lcbxb")
+stretch_mode = 3
+
+[node name="Overlay" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="Overlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Buttons" type="VBoxContainer" parent="Overlay"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 285.0
+offset_top = -42.0
+offset_right = -129.0
+offset_bottom = 69.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="StartButton" type="Button" parent="Control"]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.33200002
+anchor_right = 0.7587607
+anchor_bottom = 0.374
+offset_top = -0.29205322
+offset_bottom = 0.40594482
+theme_override_styles/normal = SubResource("StyleBoxEmpty_lcbxb")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_2muur")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_sj461")
+
+[node name="Settings" type="Button" parent="Control"]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.43400002
+anchor_right = 0.758
+anchor_bottom = 0.47300002
+offset_left = 1.5258789e-05
+offset_top = -0.8251343
+offset_right = 0.17199707
+offset_bottom = -0.6630249
+theme_override_styles/normal = SubResource("StyleBoxEmpty_lcbxb")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_2muur")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_sj461")
+
+[node name="Quit" type="Button" parent="Control"]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.536
+anchor_right = 0.7741935
+anchor_bottom = 0.59000003
+offset_top = 0.3840332
+offset_right = 4.0
+offset_bottom = -0.29003906
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_lcbxb")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_2muur")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_sj461")

@@ -1,0 +1,1504 @@
+[gd_scene load_steps=44 format=3 uid="uid://b2g4uf3jd6pyo"]
+
+[ext_resource type="Texture2D" uid="uid://bw0y5u1fukmdr" path="res://Asset/Sprites/level0.png" id="1_7qjp2"]
+[ext_resource type="Script" uid="uid://crudvueufdmgu" path="res://LavaKill.gd" id="1_brat7"]
+[ext_resource type="Script" uid="uid://787wrafg5wvc" path="res://Asset/Scene/Areas/character_body_2d.gd" id="1_s1r6y"]
+[ext_resource type="Script" uid="uid://0m4woisqgq8x" path="res://Asset/Scene/Areas/world.gd" id="1_ugosp"]
+[ext_resource type="Texture2D" uid="uid://dgvdkruwph7cx" path="res://Asset/Sprites/player0.png" id="3_mydrd"]
+[ext_resource type="Texture2D" uid="uid://b1nr5d24vukx8" path="res://Asset/Sprites/transition0_1.png" id="3_qd022"]
+[ext_resource type="Script" uid="uid://ckbkwbwq8vqmy" path="res://Asset/Scene/Areas/camera_2d.gd" id="3_td7my"]
+[ext_resource type="Texture2D" uid="uid://lohjg8878kx4" path="res://Asset/Sprites/transition2_3.png" id="4_v3bjv"]
+[ext_resource type="Texture2D" uid="uid://by0hk7qbi0d6x" path="res://Asset/Sprites/background.png" id="5_7qjp2"]
+[ext_resource type="Texture2D" uid="uid://dbo7lwk6q7xbr" path="res://Asset/Sprites/block.png" id="5_x5uj2"]
+[ext_resource type="Texture2D" uid="uid://dgbmkqob240pc" path="res://Asset/Sprites/sky plane.png" id="6_1wyyv"]
+[ext_resource type="Texture2D" uid="uid://cmortjb2vvetu" path="res://Asset/Sprites/lava_walls.png" id="7_n2bua"]
+[ext_resource type="Texture2D" uid="uid://cdu24si1m7igl" path="res://Asset/Sprites/sky.png" id="9_v3bjv"]
+[ext_resource type="Texture2D" uid="uid://bihxgciyg055c" path="res://Asset/Sprites/topofmountain.png" id="12_n2bua"]
+[ext_resource type="Texture2D" uid="uid://bqf8rgby714k2" path="res://Asset/Sprites/wonka village2.png" id="12_rldbp"]
+[ext_resource type="Texture2D" uid="uid://co8aql44jsbhk" path="res://Asset/Sprites/rockwall1.png" id="13_uor4q"]
+[ext_resource type="Texture2D" uid="uid://b5ktv4w8ciopu" path="res://Asset/Sprites/toprock1.png" id="14_t8sw8"]
+[ext_resource type="Texture2D" uid="uid://ojuivlgdgaya" path="res://Asset/Sprites/rockwall2.png" id="15_brgwv"]
+[ext_resource type="Texture2D" uid="uid://d2fitjcaqkij2" path="res://Asset/Sprites/block2.png" id="17_t8sw8"]
+[ext_resource type="Texture2D" uid="uid://dfm27dpr7vcf4" path="res://Asset/Sprites/block3.png" id="18_aq5ur"]
+[ext_resource type="Texture2D" uid="uid://b2ijhsynon5rk" path="res://Asset/Sprites/cloud.png" id="19_aq5ur"]
+[ext_resource type="Texture2D" uid="uid://b7xef03uer2d0" path="res://Asset/Sprites/block3.2.png" id="19_b2mes"]
+[ext_resource type="Texture2D" uid="uid://2s5llhpe0vqw" path="res://Asset/Sprites/block4.0.png" id="20_b2mes"]
+[ext_resource type="Texture2D" uid="uid://bh0dxc2ugbhp7" path="res://Asset/Sprites/block5.png" id="21_qv4rp"]
+[ext_resource type="Texture2D" uid="uid://b6iql758nf2j5" path="res://Asset/Sprites/skymore.png" id="23_rldbp"]
+[ext_resource type="Texture2D" uid="uid://byxjdck1plftn" path="res://Asset/Sprites/rock wall.png" id="25_6qgj7"]
+[ext_resource type="PackedScene" uid="uid://c384tl71cgqeo" path="res://Asset/Scene/Areas/pause_menu.tscn" id="26_66r12"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ugosp"]
+size = Vector2(2836, 123.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v3bjv"]
+size = Vector2(246, 31268)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5w5kg"]
+size = Vector2(264, 31282)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qv4rp"]
+size = Vector2(265, 11349.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rldbp"]
+size = Vector2(511.5, 359)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_brat7"]
+size = Vector2(294, 11478)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6qgj7"]
+size = Vector2(619, 300)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kklhk"]
+size = Vector2(4363, 263)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s1r6y"]
+size = Vector2(182, 150)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_td7my"]
+size = Vector2(460.5, 118.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mydrd"]
+size = Vector2(477, 145.53125)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_qv4rp"]
+a = Vector2(382, 1)
+b = Vector2(152, 1)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_b2mes"]
+a = Vector2(213, 11)
+b = Vector2(0, 6)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r33iq"]
+size = Vector2(249, 63)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_66r12"]
+size = Vector2(2736, 88)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_ugosp"]
+a = Vector2(3, -1)
+b = Vector2(73, -1)
+
+[node name="World" type="Node2D"]
+position = Vector2(228, 1069)
+script = ExtResource("1_ugosp")
+
+[node name="lavakill" type="Area2D" parent="." node_paths=PackedStringArray("level_start_pos") groups=["player"]]
+visibility_layer = 8
+position = Vector2(-626, -268)
+collision_layer = 8
+script = ExtResource("1_brat7")
+level_start_pos = NodePath("../Playerstart")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="lavakill"]
+position = Vector2(-76, -66)
+collision_layer = 15
+collision_mask = 15
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="lavakill/StaticBody2D"]
+light_mask = 31
+visibility_layer = 31
+position = Vector2(71, -122)
+shape = SubResource("RectangleShape2D_ugosp")
+
+[node name="LeftWall" type="StaticBody2D" parent="."]
+position = Vector2(-2029, -294)
+
+[node name="Leftwallbound" type="CollisionShape2D" parent="LeftWall"]
+position = Vector2(-137, -15599)
+shape = SubResource("RectangleShape2D_v3bjv")
+
+[node name="RightWall" type="StaticBody2D" parent="."]
+position = Vector2(787, -294)
+
+[node name="rightwallbound" type="CollisionShape2D" parent="RightWall"]
+position = Vector2(137, -15623)
+shape = SubResource("RectangleShape2D_5w5kg")
+
+[node name="topleftwall2" type="StaticBody2D" parent="."]
+position = Vector2(-2933, -38273)
+
+[node name="topleftbound" type="CollisionShape2D" parent="topleftwall2"]
+position = Vector2(0, 1144.75)
+shape = SubResource("RectangleShape2D_qv4rp")
+
+[node name="topleftfloor" type="CollisionShape2D" parent="topleftwall2"]
+position = Vector2(393.75, 6921)
+shape = SubResource("RectangleShape2D_rldbp")
+
+[node name="toprightwall" type="StaticBody2D" parent="."]
+position = Vector2(1694, -38273)
+
+[node name="toprightbound" type="CollisionShape2D" parent="toprightwall"]
+position = Vector2(0, 1218)
+shape = SubResource("RectangleShape2D_brat7")
+
+[node name="toprightfloor" type="CollisionShape2D" parent="toprightwall"]
+position = Vector2(-333, 6865)
+shape = SubResource("RectangleShape2D_6qgj7")
+
+[node name="topoftheworld" type="StaticBody2D" parent="."]
+position = Vector2(-2726, -42723)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="topoftheworld"]
+position = Vector2(2108.5, 51.5)
+shape = SubResource("RectangleShape2D_kklhk")
+
+[node name="Level0" type="Sprite2D" parent="."]
+position = Vector2(673.5, -1450.25)
+scale = Vector2(2.7490234, 1.4970703)
+texture = ExtResource("1_7qjp2")
+
+[node name="Level0" type="Sprite2D" parent="Level0"]
+position = Vector2(-1024.3159, 2.8388767)
+scale = Vector2(1.0063006, 1.0029383)
+texture = ExtResource("1_7qjp2")
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(-2141, -3496.25)
+scale = Vector2(4.6264267, 2.5509193)
+texture = ExtResource("5_7qjp2")
+
+[node name="Background2" type="Sprite2D" parent="."]
+position = Vector2(679, -3499)
+scale = Vector2(4.574225, 2.5431402)
+texture = ExtResource("5_7qjp2")
+
+[node name="Background3" type="Sprite2D" parent="."]
+position = Vector2(-2142.75, -5285.625)
+scale = Vector2(4.6207185, 2.510962)
+texture = ExtResource("5_7qjp2")
+
+[node name="Background4" type="Sprite2D" parent="."]
+position = Vector2(672.25006, -5284)
+scale = Vector2(4.596248, 2.5077794)
+texture = ExtResource("5_7qjp2")
+
+[node name="Transition01" type="Sprite2D" parent="."]
+position = Vector2(-739, -8593)
+scale = Vector2(5.507813, 3.188802)
+texture = ExtResource("3_qd022")
+
+[node name="Transition23" type="Sprite2D" parent="."]
+position = Vector2(-736.00006, -13711)
+scale = Vector2(5.5078125, 3.4817698)
+texture = ExtResource("4_v3bjv")
+
+[node name="Playerstart" type="Node2D" parent="."]
+position = Vector2(-15, -783)
+
+[node name="Sky" type="Sprite2D" parent="."]
+position = Vector2(-722.43744, -28468)
+scale = Vector2(5.475464, 5.501952)
+texture = ExtResource("9_v3bjv")
+
+[node name="SkyPlane" type="Sprite2D" parent="."]
+position = Vector2(-726, -34370)
+scale = Vector2(5.4755855, 6.0253916)
+texture = ExtResource("6_1wyyv")
+
+[node name="LavaWalls" type="Sprite2D" parent="."]
+position = Vector2(-2183, -1129)
+scale = Vector2(0.70214844, 1.0234375)
+texture = ExtResource("7_n2bua")
+
+[node name="LavaWalls2" type="Sprite2D" parent="."]
+light_mask = 0
+position = Vector2(-2201, -2303)
+scale = Vector2(0.80078125, 0.9316406)
+texture = ExtResource("7_n2bua")
+
+[node name="LavaWalls3" type="Sprite2D" parent="."]
+position = Vector2(-2210, -3467.9998)
+scale = Vector2(0.84765625, 1.0055338)
+texture = ExtResource("7_n2bua")
+
+[node name="LavaWalls4" type="Sprite2D" parent="."]
+position = Vector2(-2210.0002, -4681.0005)
+scale = Vector2(0.8925781, 0.98828125)
+texture = ExtResource("7_n2bua")
+
+[node name="LavaWalls5" type="Sprite2D" parent="."]
+position = Vector2(-2234, -5711)
+scale = Vector2(1, 0.77994794)
+texture = ExtResource("7_n2bua")
+
+[node name="Topofmountain" type="Sprite2D" parent="."]
+position = Vector2(-723, -21021)
+scale = Vector2(5.507812, 9.041992)
+texture = ExtResource("12_n2bua")
+
+[node name="LavaWalls6" type="Sprite2D" parent="."]
+position = Vector2(941, -1129.0001)
+scale = Vector2(0.6235352, 1.0257161)
+texture = ExtResource("7_n2bua")
+
+[node name="LavaWalls7" type="Sprite2D" parent="."]
+position = Vector2(944.99994, -2286)
+scale = Vector2(0.7114257, 0.9033203)
+texture = ExtResource("7_n2bua")
+
+[node name="LavaWalls8" type="Sprite2D" parent="."]
+position = Vector2(956.00006, -3440)
+scale = Vector2(0.79150385, 1.0201823)
+texture = ExtResource("7_n2bua")
+
+[node name="LavaWalls9" type="Sprite2D" parent="."]
+position = Vector2(973, -4700.0005)
+scale = Vector2(0.88378906, 1.0839844)
+texture = ExtResource("7_n2bua")
+
+[node name="LavaWalls10" type="Sprite2D" parent="."]
+position = Vector2(987, -5785)
+scale = Vector2(0.91748047, 0.73274744)
+texture = ExtResource("7_n2bua")
+
+[node name="topleftwall" type="Sprite2D" parent="."]
+position = Vector2(-2240, -6575)
+scale = Vector2(5.274998, 1.3790731)
+texture = ExtResource("13_uor4q")
+
+[node name="Rockwall1" type="Sprite2D" parent="."]
+position = Vector2(1040.25, -6593.75)
+scale = Vector2(5.4937506, 1.3147513)
+texture = ExtResource("13_uor4q")
+
+[node name="Toprock1" type="Sprite2D" parent="."]
+position = Vector2(-2235, -7238)
+scale = Vector2(3.661018, 5.0413213)
+texture = ExtResource("14_t8sw8")
+
+[node name="Toprock2" type="Sprite2D" parent="."]
+position = Vector2(1017, -7265)
+scale = Vector2(4.3601747, 5.3657045)
+texture = ExtResource("14_t8sw8")
+
+[node name="Rockwall2" type="Sprite2D" parent="."]
+position = Vector2(-2262, -8085)
+scale = Vector2(2.8469946, 3.699248)
+texture = ExtResource("15_brgwv")
+
+[node name="WonkaVillage2" type="Sprite2D" parent="."]
+position = Vector2(-782.00006, -40022)
+scale = Vector2(5.520833, 4.9960933)
+texture = ExtResource("12_rldbp")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." node_paths=PackedStringArray("respawn_point") groups=["player"]]
+position = Vector2(-736, -1292)
+collision_layer = 255
+script = ExtResource("1_s1r6y")
+respawn_point = NodePath("../PlayerStart")
+kill_bottom_y = -85.0
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" groups=["player"]]
+light_mask = 31
+visibility_layer = 31
+position = Vector2(411, 497.5)
+scale = Vector2(0.17382813, 0.14941405)
+texture = ExtResource("3_mydrd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" groups=["player"]]
+light_mask = 9
+visibility_layer = 3
+position = Vector2(410, 495)
+shape = SubResource("RectangleShape2D_s1r6y")
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D"]
+position = Vector2(321.99976, 510)
+scale = Vector2(0.99999994, 0.99999994)
+script = ExtResource("3_td7my")
+
+[node name="PlayerStart" type="Marker2D" parent="."]
+position = Vector2(-550, -1551)
+
+[node name="Ground" type="StaticBody2D" parent="."]
+position = Vector2(-170, -553)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground"]
+position = Vector2(-29, -112)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block" type="Sprite2D" parent="Ground/CollisionShape2D"]
+position = Vector2(5.9604645e-08, 0)
+scale = Vector2(0.32552084, 0.2939453)
+texture = ExtResource("5_x5uj2")
+
+[node name="Ground2" type="StaticBody2D" parent="."]
+position = Vector2(536, -904)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground2"]
+position = Vector2(-142.5, -57.765625)
+shape = SubResource("RectangleShape2D_mydrd")
+
+[node name="Block" type="Sprite2D" parent="Ground2/CollisionShape2D"]
+position = Vector2(0.5000019, -17.234375)
+scale = Vector2(0.32552084, 0.2939453)
+texture = ExtResource("5_x5uj2")
+
+[node name="Ground3" type="StaticBody2D" parent="."]
+position = Vector2(-275, -1303)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground3"]
+position = Vector2(0, -140)
+shape = SubResource("RectangleShape2D_mydrd")
+
+[node name="Block" type="Sprite2D" parent="Ground3/CollisionShape2D"]
+position = Vector2(-1.8775461e-06, 0)
+scale = Vector2(0.32552084, 0.2939453)
+texture = ExtResource("5_x5uj2")
+
+[node name="Ground4" type="StaticBody2D" parent="."]
+position = Vector2(226, -2020)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground4"]
+position = Vector2(-34, -155)
+shape = SubResource("RectangleShape2D_mydrd")
+
+[node name="Block" type="Sprite2D" parent="Ground4/CollisionShape2D"]
+position = Vector2(1.937151e-06, -18)
+scale = Vector2(0.32552084, 0.2939453)
+texture = ExtResource("5_x5uj2")
+
+[node name="Ground5" type="StaticBody2D" parent="."]
+position = Vector2(-525, -1813)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground5"]
+position = Vector2(-250, -88)
+shape = SubResource("RectangleShape2D_mydrd")
+
+[node name="Block" type="Sprite2D" parent="Ground5/CollisionShape2D"]
+position = Vector2(-3.8146973e-06, -3.4332275e-05)
+scale = Vector2(0.3391927, 0.29736322)
+texture = ExtResource("5_x5uj2")
+
+[node name="Ground6" type="StaticBody2D" parent="."]
+position = Vector2(-1853, -474)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground6"]
+position = Vector2(150.5, -200.5)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block" type="Sprite2D" parent="Ground6/CollisionShape2D"]
+position = Vector2(0.5000019, 0.5)
+scale = Vector2(0.32552084, 0.2939453)
+texture = ExtResource("5_x5uj2")
+
+[node name="Ground7" type="StaticBody2D" parent="."]
+position = Vector2(-1242, -783)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground7"]
+position = Vector2(320, -121)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block" type="Sprite2D" parent="Ground7/CollisionShape2D"]
+position = Vector2(0.5000019, -29.5)
+scale = Vector2(0.32552084, 0.2939453)
+texture = ExtResource("5_x5uj2")
+
+[node name="Ground8" type="StaticBody2D" parent="."]
+position = Vector2(-1505, -2594)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground8"]
+position = Vector2(306.25, -131.25)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block" type="Sprite2D" parent="Ground8/CollisionShape2D"]
+position = Vector2(1.937151e-06, -25)
+scale = Vector2(0.32552084, 0.2939453)
+texture = ExtResource("5_x5uj2")
+
+[node name="Ground9" type="StaticBody2D" parent="."]
+position = Vector2(-1610, -1278)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground9"]
+position = Vector2(59, -184)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block" type="Sprite2D" parent="Ground9/CollisionShape2D"]
+position = Vector2(1.937151e-06, -23)
+scale = Vector2(0.32552084, 0.2939453)
+texture = ExtResource("5_x5uj2")
+
+[node name="Ground10" type="StaticBody2D" parent="."]
+position = Vector2(-1801, -2169)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground10"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block" type="Sprite2D" parent="Ground10/CollisionShape2D"]
+position = Vector2(1.937151e-06, 0)
+scale = Vector2(0.32552084, 0.2939453)
+texture = ExtResource("5_x5uj2")
+
+[node name="Ground11" type="StaticBody2D" parent="."]
+position = Vector2(-290, -2600)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground11"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block" type="Sprite2D" parent="Ground11/CollisionShape2D"]
+position = Vector2(1.937151e-06, 0)
+scale = Vector2(0.32552084, 0.2939453)
+texture = ExtResource("5_x5uj2")
+
+[node name="Ground12" type="StaticBody2D" parent="."]
+position = Vector2(-1853, -3134)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground12"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block" type="Sprite2D" parent="Ground12/CollisionShape2D"]
+position = Vector2(1.937151e-06, 0)
+scale = Vector2(0.32552084, 0.2939453)
+texture = ExtResource("5_x5uj2")
+
+[node name="Ground13" type="StaticBody2D" parent="."]
+position = Vector2(-736, -3134)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground13"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block" type="Sprite2D" parent="Ground13/CollisionShape2D"]
+position = Vector2(1.937151e-06, 0)
+scale = Vector2(0.32552084, 0.2939453)
+texture = ExtResource("5_x5uj2")
+
+[node name="Ground14" type="StaticBody2D" parent="."]
+position = Vector2(-1307, -3626)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground14"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block" type="Sprite2D" parent="Ground14/CollisionShape2D"]
+position = Vector2(1.937151e-06, 0)
+scale = Vector2(0.32552084, 0.2939453)
+texture = ExtResource("5_x5uj2")
+
+[node name="Ground15" type="StaticBody2D" parent="."]
+position = Vector2(51, -3602)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground15"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block" type="Sprite2D" parent="Ground15/CollisionShape2D"]
+position = Vector2(1.937151e-06, 0)
+scale = Vector2(0.32552084, 0.2939453)
+texture = ExtResource("5_x5uj2")
+
+[node name="Ground16" type="StaticBody2D" parent="."]
+position = Vector2(-1891, -4335)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground16"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block2" type="Sprite2D" parent="Ground16"]
+position = Vector2(309.00003, -126.99996)
+scale = Vector2(0.98800015, 0.63599986)
+texture = ExtResource("17_t8sw8")
+
+[node name="Ground17" type="StaticBody2D" parent="."]
+position = Vector2(-922, -4589)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground17"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block2" type="Sprite2D" parent="Ground17"]
+position = Vector2(309.00003, -126.99996)
+scale = Vector2(0.98800015, 0.63599986)
+texture = ExtResource("17_t8sw8")
+
+[node name="Ground18" type="StaticBody2D" parent="."]
+position = Vector2(-1853, -5112)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground18"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block2" type="Sprite2D" parent="Ground18"]
+position = Vector2(309.00003, -126.99996)
+scale = Vector2(0.98800015, 0.63599986)
+texture = ExtResource("17_t8sw8")
+
+[node name="Ground19" type="StaticBody2D" parent="."]
+position = Vector2(51, -5112)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground19"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block2" type="Sprite2D" parent="Ground19"]
+position = Vector2(309.00003, -126.99996)
+scale = Vector2(0.98800015, 0.63599986)
+texture = ExtResource("17_t8sw8")
+
+[node name="Ground20" type="StaticBody2D" parent="."]
+position = Vector2(-922, -5440)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground20"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block2" type="Sprite2D" parent="Ground20"]
+position = Vector2(309.00003, -126.99996)
+scale = Vector2(0.98800015, 0.63599986)
+texture = ExtResource("17_t8sw8")
+
+[node name="Ground21" type="StaticBody2D" parent="."]
+position = Vector2(-1791, -5726)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground21"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block2" type="Sprite2D" parent="Ground21"]
+position = Vector2(309.00003, -126.99996)
+scale = Vector2(0.98800015, 0.63599986)
+texture = ExtResource("17_t8sw8")
+
+[node name="Ground22" type="StaticBody2D" parent="."]
+position = Vector2(-25, -6012)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground22"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block2" type="Sprite2D" parent="Ground22"]
+position = Vector2(309.00003, -126.99996)
+scale = Vector2(0.98800015, 0.63599986)
+texture = ExtResource("17_t8sw8")
+
+[node name="Ground23" type="StaticBody2D" parent="."]
+position = Vector2(-1449, -6348)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground23"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block2" type="Sprite2D" parent="Ground23"]
+position = Vector2(309.00003, -126.99996)
+scale = Vector2(0.98800015, 0.63599986)
+texture = ExtResource("17_t8sw8")
+
+[node name="Ground24" type="StaticBody2D" parent="."]
+position = Vector2(-199, -6718)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground24"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block2" type="Sprite2D" parent="Ground24"]
+position = Vector2(309.00003, -126.99996)
+scale = Vector2(0.98800015, 0.63599986)
+texture = ExtResource("17_t8sw8")
+
+[node name="Ground25" type="StaticBody2D" parent="."]
+position = Vector2(-1853, -7036)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground25"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block2" type="Sprite2D" parent="Ground25"]
+position = Vector2(309.00003, -126.99996)
+scale = Vector2(0.98800015, 0.63599986)
+texture = ExtResource("17_t8sw8")
+
+[node name="Ground25" type="StaticBody2D" parent="Ground25"]
+position = Vector2(931, -254)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground25/Ground25"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block2" type="Sprite2D" parent="Ground25/Ground25"]
+position = Vector2(309.00003, -126.99996)
+scale = Vector2(0.98800015, 0.63599986)
+texture = ExtResource("17_t8sw8")
+
+[node name="Ground26" type="StaticBody2D" parent="."]
+position = Vector2(-1807, -7968)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground26"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block3" type="Sprite2D" parent="Ground26/CollisionShape2D"]
+position = Vector2(-9.000003, -8.999887)
+scale = Vector2(0.8153595, 0.59681374)
+texture = ExtResource("18_aq5ur")
+
+[node name="Ground27" type="StaticBody2D" parent="."]
+position = Vector2(35, -12226)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground27"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block3" type="Sprite2D" parent="Ground27/CollisionShape2D"]
+position = Vector2(-9.000003, -8.999887)
+scale = Vector2(0.8153595, 0.59681374)
+texture = ExtResource("18_aq5ur")
+
+[node name="Ground28" type="StaticBody2D" parent="."]
+position = Vector2(-2077, -8700)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground28"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Ground28" type="StaticBody2D" parent="Ground28"]
+position = Vector2(2471, 664)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground28/Ground28"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Ground29" type="StaticBody2D" parent="."]
+position = Vector2(200, -7514)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground29"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block3_2" type="Sprite2D" parent="Ground29/CollisionShape2D"]
+position = Vector2(-12.999996, 3.4332275e-05)
+scale = Vector2(0.909, 0.56200016)
+texture = ExtResource("19_b2mes")
+
+[node name="Ground30" type="StaticBody2D" parent="."]
+position = Vector2(-449, -8577)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground30"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Cloud" type="Sprite2D" parent="Ground30/CollisionShape2D"]
+position = Vector2(-17, -16)
+scale = Vector2(0.9689542, 0.45588234)
+texture = ExtResource("19_aq5ur")
+
+[node name="Ground31" type="StaticBody2D" parent="."]
+position = Vector2(-1387, -9068)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground31"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Cloud" type="Sprite2D" parent="Ground31/CollisionShape2D"]
+position = Vector2(-17, -16)
+scale = Vector2(0.9689542, 0.45588234)
+texture = ExtResource("19_aq5ur")
+
+[node name="Ground32" type="StaticBody2D" parent="."]
+position = Vector2(-58, -9304)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground32"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Cloud" type="Sprite2D" parent="Ground32/CollisionShape2D"]
+position = Vector2(-17, -16)
+scale = Vector2(0.9689542, 0.45588234)
+texture = ExtResource("19_aq5ur")
+
+[node name="Ground33" type="StaticBody2D" parent="."]
+position = Vector2(-1702, -9683)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground33"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Cloud" type="Sprite2D" parent="Ground33/CollisionShape2D"]
+position = Vector2(-17, -16)
+scale = Vector2(0.9689542, 0.45588234)
+texture = ExtResource("19_aq5ur")
+
+[node name="Ground34" type="StaticBody2D" parent="."]
+position = Vector2(-244, -10175)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground34"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Cloud" type="Sprite2D" parent="Ground34/CollisionShape2D"]
+position = Vector2(-17, -16)
+scale = Vector2(0.9689542, 0.45588234)
+texture = ExtResource("19_aq5ur")
+
+[node name="Ground34" type="StaticBody2D" parent="Ground34"]
+position = Vector2(-1708, -127)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground34/Ground34"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Cloud" type="Sprite2D" parent="Ground34/Ground34/CollisionShape2D"]
+position = Vector2(-17, -16)
+scale = Vector2(0.9689542, 0.45588234)
+texture = ExtResource("19_aq5ur")
+
+[node name="Ground35" type="StaticBody2D" parent="."]
+position = Vector2(-1335, -10895)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground35"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block4_0" type="Sprite2D" parent="Ground35/CollisionShape2D"]
+position = Vector2(-12.624978, -17.24996)
+scale = Vector2(0.8934998, 0.36099988)
+texture = ExtResource("20_b2mes")
+
+[node name="Ground36" type="StaticBody2D" parent="."]
+position = Vector2(-75, -10895)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground36"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block4_0" type="Sprite2D" parent="Ground36/CollisionShape2D"]
+position = Vector2(-12.624978, -17.24996)
+scale = Vector2(0.8934998, 0.36099988)
+texture = ExtResource("20_b2mes")
+
+[node name="Ground37" type="StaticBody2D" parent="."]
+position = Vector2(-2166, -11568)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground37"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block4_0" type="Sprite2D" parent="Ground37/CollisionShape2D"]
+position = Vector2(-12.624978, -17.24996)
+scale = Vector2(0.8934998, 0.36099988)
+texture = ExtResource("20_b2mes")
+
+[node name="Ground38" type="StaticBody2D" parent="."]
+position = Vector2(-261, -11622)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground38"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block4_0" type="Sprite2D" parent="Ground38/CollisionShape2D"]
+position = Vector2(-12.624978, -17.24996)
+scale = Vector2(0.8934998, 0.36099988)
+texture = ExtResource("20_b2mes")
+
+[node name="Ground39" type="StaticBody2D" parent="."]
+position = Vector2(-1595, -12085)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground39"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Block4_0" type="Sprite2D" parent="Ground39/CollisionShape2D"]
+position = Vector2(-12.624978, -17.24996)
+scale = Vector2(0.8934998, 0.36099988)
+texture = ExtResource("20_b2mes")
+
+[node name="Ground40" type="StaticBody2D" parent="."]
+position = Vector2(-2106, -12655)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground40"]
+position = Vector2(-295, -125)
+shape = SubResource("SegmentShape2D_qv4rp")
+
+[node name="Ground41" type="StaticBody2D" parent="."]
+position = Vector2(496, -12780)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground41"]
+shape = SubResource("SegmentShape2D_b2mes")
+
+[node name="Ground42" type="StaticBody2D" parent="."]
+position = Vector2(-726, -12624)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground42"]
+position = Vector2(0, -155)
+shape = SubResource("SegmentShape2D_b2mes")
+
+[node name="Ground43" type="StaticBody2D" parent="."]
+position = Vector2(-2302, -13168)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground43"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Cloud" type="Sprite2D" parent="Ground43/CollisionShape2D"]
+position = Vector2(-17, -16)
+scale = Vector2(0.9689542, 0.45588234)
+texture = ExtResource("19_aq5ur")
+
+[node name="Ground44" type="StaticBody2D" parent="."]
+position = Vector2(-1261, -13640)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground44"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Cloud" type="Sprite2D" parent="Ground44/CollisionShape2D"]
+position = Vector2(-17, -16)
+scale = Vector2(0.9689542, 0.45588234)
+texture = ExtResource("19_aq5ur")
+
+[node name="Ground45" type="StaticBody2D" parent="."]
+position = Vector2(-75, -13295)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground45"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Cloud" type="Sprite2D" parent="Ground45/CollisionShape2D"]
+position = Vector2(-17, -16)
+scale = Vector2(0.9689542, 0.45588234)
+texture = ExtResource("19_aq5ur")
+
+[node name="Ground46" type="StaticBody2D" parent="."]
+position = Vector2(-1823, -14009)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground46"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Cloud" type="Sprite2D" parent="Ground46/CollisionShape2D"]
+position = Vector2(-17, -16)
+scale = Vector2(0.9689542, 0.45588234)
+texture = ExtResource("19_aq5ur")
+
+[node name="Ground47" type="StaticBody2D" parent="."]
+position = Vector2(-736, -14118)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground47"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Cloud" type="Sprite2D" parent="Ground47/CollisionShape2D"]
+position = Vector2(-17, -16)
+scale = Vector2(0.9689542, 0.45588234)
+texture = ExtResource("19_aq5ur")
+
+[node name="Ground48" type="StaticBody2D" parent="."]
+position = Vector2(-1126, -14812)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground48"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Cloud" type="Sprite2D" parent="Ground48/CollisionShape2D"]
+position = Vector2(-17, -16)
+scale = Vector2(0.9689542, 0.45588234)
+texture = ExtResource("19_aq5ur")
+
+[node name="Ground49" type="StaticBody2D" parent="."]
+position = Vector2(118, -14404)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground49"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Cloud" type="Sprite2D" parent="Ground49/CollisionShape2D"]
+position = Vector2(-17, -16)
+scale = Vector2(0.9689542, 0.45588234)
+texture = ExtResource("19_aq5ur")
+
+[node name="Ground50" type="StaticBody2D" parent="."]
+position = Vector2(-2019, -14939)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground50"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Cloud" type="Sprite2D" parent="Ground50/CollisionShape2D"]
+position = Vector2(-17, -16)
+scale = Vector2(0.9689542, 0.45588234)
+texture = ExtResource("19_aq5ur")
+
+[node name="Ground51" type="StaticBody2D" parent="."]
+position = Vector2(52, -15175)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground51"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Cloud" type="Sprite2D" parent="Ground51/CollisionShape2D"]
+position = Vector2(-17, -16)
+scale = Vector2(0.9689542, 0.45588234)
+texture = ExtResource("19_aq5ur")
+
+[node name="Ground52" type="StaticBody2D" parent="."]
+position = Vector2(-1451, -15572)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground52"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Cloud" type="Sprite2D" parent="Ground52/CollisionShape2D"]
+position = Vector2(-17, -16)
+scale = Vector2(0.9689542, 0.45588234)
+texture = ExtResource("19_aq5ur")
+
+[node name="Ground53" type="StaticBody2D" parent="."]
+position = Vector2(-514, -15984)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground53"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Cloud" type="Sprite2D" parent="Ground53/CollisionShape2D"]
+position = Vector2(-17, -16)
+scale = Vector2(0.9689542, 0.45588234)
+texture = ExtResource("19_aq5ur")
+
+[node name="Ground54" type="StaticBody2D" parent="."]
+position = Vector2(-1891, -16562)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground54"]
+position = Vector2(29.5, -32.5)
+shape = SubResource("RectangleShape2D_r33iq")
+
+[node name="Block5" type="Sprite2D" parent="Ground54/CollisionShape2D"]
+position = Vector2(-13.999878, -1)
+scale = Vector2(0.6060004, 0.44200012)
+texture = ExtResource("21_qv4rp")
+
+[node name="Ground55" type="StaticBody2D" parent="."]
+position = Vector2(-15, -16934)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground55"]
+position = Vector2(29.5, -32.5)
+shape = SubResource("RectangleShape2D_r33iq")
+
+[node name="Block5" type="Sprite2D" parent="Ground55/CollisionShape2D"]
+position = Vector2(-13.999878, -1)
+scale = Vector2(0.6060004, 0.44200012)
+texture = ExtResource("21_qv4rp")
+
+[node name="Ground56" type="StaticBody2D" parent="."]
+position = Vector2(-1861, -17660)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground56"]
+position = Vector2(29.5, -32.5)
+shape = SubResource("RectangleShape2D_r33iq")
+
+[node name="Block5" type="Sprite2D" parent="Ground56/CollisionShape2D"]
+position = Vector2(-13.999878, -1)
+scale = Vector2(0.6060004, 0.44200012)
+texture = ExtResource("21_qv4rp")
+
+[node name="Ground57" type="StaticBody2D" parent="."]
+position = Vector2(-949, -18466)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground57"]
+position = Vector2(29.5, -32.5)
+shape = SubResource("RectangleShape2D_r33iq")
+
+[node name="Block5" type="Sprite2D" parent="Ground57/CollisionShape2D"]
+position = Vector2(-13.999878, -1)
+scale = Vector2(0.6060004, 0.44200012)
+texture = ExtResource("21_qv4rp")
+
+[node name="Ground58" type="StaticBody2D" parent="."]
+position = Vector2(-15, -18086)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground58"]
+position = Vector2(29.5, -32.5)
+shape = SubResource("RectangleShape2D_r33iq")
+
+[node name="Block5" type="Sprite2D" parent="Ground58/CollisionShape2D"]
+position = Vector2(-13.999878, -1)
+scale = Vector2(0.6060004, 0.44200012)
+texture = ExtResource("21_qv4rp")
+
+[node name="Ground59" type="StaticBody2D" parent="."]
+position = Vector2(-1722, -18977)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground59"]
+position = Vector2(29.5, -32.5)
+shape = SubResource("RectangleShape2D_r33iq")
+
+[node name="Block5" type="Sprite2D" parent="Ground59/CollisionShape2D"]
+position = Vector2(-13.999878, -1)
+scale = Vector2(0.6060004, 0.44200012)
+texture = ExtResource("21_qv4rp")
+
+[node name="Ground60" type="StaticBody2D" parent="."]
+position = Vector2(271, -18977)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground60"]
+position = Vector2(29.5, -32.5)
+shape = SubResource("RectangleShape2D_r33iq")
+
+[node name="Block5" type="Sprite2D" parent="Ground60/CollisionShape2D"]
+position = Vector2(-13.999878, -1)
+scale = Vector2(0.6060004, 0.44200012)
+texture = ExtResource("21_qv4rp")
+
+[node name="Ground61" type="StaticBody2D" parent="."]
+position = Vector2(-1495, -20517)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground61"]
+position = Vector2(29.5, -32.5)
+shape = SubResource("RectangleShape2D_r33iq")
+
+[node name="Block5" type="Sprite2D" parent="Ground61/CollisionShape2D"]
+position = Vector2(-13.999878, -1)
+scale = Vector2(0.6060004, 0.44200012)
+texture = ExtResource("21_qv4rp")
+
+[node name="Ground62" type="StaticBody2D" parent="."]
+position = Vector2(-75, -19996)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground62"]
+position = Vector2(29.5, -32.5)
+shape = SubResource("RectangleShape2D_r33iq")
+
+[node name="Block5" type="Sprite2D" parent="Ground62/CollisionShape2D"]
+position = Vector2(-13.999878, -1)
+scale = Vector2(0.6060004, 0.44200012)
+texture = ExtResource("21_qv4rp")
+
+[node name="Ground63" type="StaticBody2D" parent="."]
+position = Vector2(-1656, -21636)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground63"]
+position = Vector2(-295, -125)
+shape = SubResource("SegmentShape2D_qv4rp")
+
+[node name="Ground64" type="StaticBody2D" parent="."]
+position = Vector2(35, -22341)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground64"]
+position = Vector2(-295, -125)
+shape = SubResource("SegmentShape2D_qv4rp")
+
+[node name="Ground65" type="StaticBody2D" parent="."]
+position = Vector2(-1235, -23217)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground65"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Cloud" type="Sprite2D" parent="Ground65/CollisionShape2D"]
+position = Vector2(-17, -16)
+scale = Vector2(0.9689542, 0.45588234)
+texture = ExtResource("19_aq5ur")
+
+[node name="Ground66" type="StaticBody2D" parent="."]
+position = Vector2(-1091, -22341)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground66"]
+position = Vector2(29.5, -32.5)
+shape = SubResource("RectangleShape2D_r33iq")
+
+[node name="Block5" type="Sprite2D" parent="Ground66/CollisionShape2D"]
+position = Vector2(-13.999878, -1)
+scale = Vector2(0.6060004, 0.44200012)
+texture = ExtResource("21_qv4rp")
+
+[node name="Ground67" type="StaticBody2D" parent="."]
+position = Vector2(-514, -24092)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground67"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Cloud" type="Sprite2D" parent="Ground67/CollisionShape2D"]
+position = Vector2(-17, -16)
+scale = Vector2(0.9689542, 0.45588234)
+texture = ExtResource("19_aq5ur")
+
+[node name="Ground67" type="StaticBody2D" parent="Ground67"]
+position = Vector2(-1188, -350)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground67/Ground67"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Cloud" type="Sprite2D" parent="Ground67/Ground67/CollisionShape2D"]
+position = Vector2(-17, -16)
+scale = Vector2(0.9689542, 0.45588234)
+texture = ExtResource("19_aq5ur")
+
+[node name="Ground68" type="StaticBody2D" parent="."]
+position = Vector2(-550, -25028)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground68"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Cloud" type="Sprite2D" parent="Ground68/CollisionShape2D"]
+position = Vector2(-17, -16)
+scale = Vector2(0.9689542, 0.45588234)
+texture = ExtResource("19_aq5ur")
+
+[node name="Ground69" type="StaticBody2D" parent="."]
+position = Vector2(-1406, -25651)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground69"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Cloud" type="Sprite2D" parent="Ground69/CollisionShape2D"]
+position = Vector2(-17, -16)
+scale = Vector2(0.9689542, 0.45588234)
+texture = ExtResource("19_aq5ur")
+
+[node name="Ground70" type="StaticBody2D" parent="."]
+position = Vector2(-965, -26413)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground70"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Cloud" type="Sprite2D" parent="Ground70/CollisionShape2D"]
+position = Vector2(-17, -16)
+scale = Vector2(0.9689542, 0.45588234)
+texture = ExtResource("19_aq5ur")
+
+[node name="Ground71" type="StaticBody2D" parent="."]
+position = Vector2(-1423, -27669)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground71"]
+position = Vector2(-295, -125)
+shape = SubResource("SegmentShape2D_qv4rp")
+
+[node name="Ground72" type="StaticBody2D" parent="."]
+position = Vector2(690, -28927)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground72"]
+position = Vector2(-295, -125)
+shape = SubResource("SegmentShape2D_qv4rp")
+
+[node name="Ground73" type="StaticBody2D" parent="."]
+position = Vector2(-1535, -29869)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground73"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Cloud" type="Sprite2D" parent="Ground73/CollisionShape2D"]
+position = Vector2(-17, -16)
+scale = Vector2(0.9689542, 0.45588234)
+texture = ExtResource("19_aq5ur")
+
+[node name="Ground74" type="StaticBody2D" parent="."]
+position = Vector2(-1335, -33416)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground74"]
+position = Vector2(-176, -54)
+shape = SubResource("SegmentShape2D_b2mes")
+
+[node name="Cloud" type="Sprite2D" parent="."]
+position = Vector2(-2536, -31416)
+texture = ExtResource("19_aq5ur")
+
+[node name="Cloud2" type="Sprite2D" parent="."]
+position = Vector2(1401, -31472)
+texture = ExtResource("19_aq5ur")
+
+[node name="Ground75" type="StaticBody2D" parent="."]
+position = Vector2(760, -34599)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground75"]
+position = Vector2(59, 0)
+shape = SubResource("SegmentShape2D_b2mes")
+
+[node name="Ground76" type="StaticBody2D" parent="."]
+position = Vector2(-1199, -38485)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground76"]
+position = Vector2(668, 123)
+shape = SubResource("RectangleShape2D_66r12")
+
+[node name="Ground77" type="StaticBody2D" parent="."]
+position = Vector2(-2166, -35896)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground77"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Cloud" type="Sprite2D" parent="Ground77/CollisionShape2D"]
+position = Vector2(-17, -16)
+scale = Vector2(0.9689542, 0.45588234)
+texture = ExtResource("19_aq5ur")
+
+[node name="Ground78" type="StaticBody2D" parent="."]
+position = Vector2(135, -36507)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground78"]
+position = Vector2(296, -127)
+shape = SubResource("RectangleShape2D_td7my")
+
+[node name="Cloud" type="Sprite2D" parent="Ground78/CollisionShape2D"]
+position = Vector2(-17, -16)
+scale = Vector2(0.9689542, 0.45588234)
+texture = ExtResource("19_aq5ur")
+
+[node name="steptowonka" type="StaticBody2D" parent="."]
+position = Vector2(-2746, -37570)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="steptowonka"]
+position = Vector2(19.5, -48.75)
+shape = SubResource("SegmentShape2D_ugosp")
+
+[node name="Block3" type="Sprite2D" parent="steptowonka"]
+position = Vector2(58.499878, -37.75009)
+scale = Vector2(0.19117647, 0.13357806)
+texture = ExtResource("18_aq5ur")
+
+[node name="steptowonka2" type="StaticBody2D" parent="."]
+position = Vector2(-2299, -37879)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="steptowonka2"]
+position = Vector2(19.5, 16.25)
+shape = SubResource("SegmentShape2D_ugosp")
+
+[node name="Block3" type="Sprite2D" parent="steptowonka2"]
+position = Vector2(58.499878, 27.249908)
+scale = Vector2(0.19117647, 0.13357806)
+texture = ExtResource("18_aq5ur")
+
+[node name="steptowonka3" type="StaticBody2D" parent="."]
+position = Vector2(-2522, -37732)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="steptowonka3"]
+position = Vector2(19.5, 16.25)
+shape = SubResource("SegmentShape2D_ugosp")
+
+[node name="Block3" type="Sprite2D" parent="steptowonka3"]
+position = Vector2(58.499878, 27.249908)
+scale = Vector2(0.19117647, 0.13357806)
+texture = ExtResource("18_aq5ur")
+
+[node name="steptowonka4" type="StaticBody2D" parent="."]
+position = Vector2(-2611, -37990)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="steptowonka4"]
+position = Vector2(19.5, 16.25)
+shape = SubResource("SegmentShape2D_ugosp")
+
+[node name="Block3" type="Sprite2D" parent="steptowonka4"]
+position = Vector2(58.499878, 27.249908)
+scale = Vector2(0.19117647, 0.13357806)
+texture = ExtResource("18_aq5ur")
+
+[node name="steptowonka5" type="StaticBody2D" parent="."]
+position = Vector2(-2401, -38192)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="steptowonka5"]
+position = Vector2(19.5, 16.25)
+shape = SubResource("SegmentShape2D_ugosp")
+
+[node name="Block3" type="Sprite2D" parent="steptowonka5"]
+position = Vector2(58.499878, 27.249908)
+scale = Vector2(0.19117647, 0.13357806)
+texture = ExtResource("18_aq5ur")
+
+[node name="steptowonka13" type="StaticBody2D" parent="."]
+position = Vector2(-2230, -38378)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="steptowonka13"]
+position = Vector2(19.5, 16.25)
+shape = SubResource("SegmentShape2D_ugosp")
+
+[node name="Block3" type="Sprite2D" parent="steptowonka13"]
+position = Vector2(58.499878, 27.249908)
+scale = Vector2(0.19117647, 0.13357806)
+texture = ExtResource("18_aq5ur")
+
+[node name="steptowonka6" type="StaticBody2D" parent="."]
+position = Vector2(924, -37570)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="steptowonka6"]
+position = Vector2(19.5, 16.25)
+shape = SubResource("SegmentShape2D_ugosp")
+
+[node name="Block3" type="Sprite2D" parent="steptowonka6"]
+position = Vector2(58.499878, 27.249908)
+scale = Vector2(0.19117647, 0.13357806)
+texture = ExtResource("18_aq5ur")
+
+[node name="steptowonka7" type="StaticBody2D" parent="."]
+position = Vector2(1260, -37732)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="steptowonka7"]
+position = Vector2(19.5, 16.25)
+shape = SubResource("SegmentShape2D_ugosp")
+
+[node name="Block3" type="Sprite2D" parent="steptowonka7"]
+position = Vector2(58.499878, 27.249908)
+scale = Vector2(0.19117647, 0.13357806)
+texture = ExtResource("18_aq5ur")
+
+[node name="steptowonka8" type="StaticBody2D" parent="."]
+position = Vector2(1115, -37635)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="steptowonka8"]
+position = Vector2(19.5, 16.25)
+shape = SubResource("SegmentShape2D_ugosp")
+
+[node name="Block3" type="Sprite2D" parent="steptowonka8"]
+position = Vector2(58.499878, 27.249908)
+scale = Vector2(0.19117647, 0.13357806)
+texture = ExtResource("18_aq5ur")
+
+[node name="steptowonka9" type="StaticBody2D" parent="."]
+position = Vector2(1041, -37863)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="steptowonka9"]
+position = Vector2(19.5, 16.25)
+shape = SubResource("SegmentShape2D_ugosp")
+
+[node name="Block3" type="Sprite2D" parent="steptowonka9"]
+position = Vector2(58.499878, 27.249908)
+scale = Vector2(0.19117647, 0.13357806)
+texture = ExtResource("18_aq5ur")
+
+[node name="steptowonka10" type="StaticBody2D" parent="."]
+position = Vector2(1135, -38045)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="steptowonka10"]
+position = Vector2(19.5, 16.25)
+shape = SubResource("SegmentShape2D_ugosp")
+
+[node name="Block3" type="Sprite2D" parent="steptowonka10"]
+position = Vector2(58.499878, 27.249908)
+scale = Vector2(0.19117647, 0.13357806)
+texture = ExtResource("18_aq5ur")
+
+[node name="steptowonka11" type="StaticBody2D" parent="."]
+position = Vector2(1361, -38150)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="steptowonka11"]
+position = Vector2(19.5, 16.25)
+shape = SubResource("SegmentShape2D_ugosp")
+
+[node name="Block3" type="Sprite2D" parent="steptowonka11"]
+position = Vector2(58.499878, 27.249908)
+scale = Vector2(0.19117647, 0.13357806)
+texture = ExtResource("18_aq5ur")
+
+[node name="steptowonka12" type="StaticBody2D" parent="."]
+position = Vector2(1361, -38150)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="steptowonka12"]
+position = Vector2(19.5, 16.25)
+shape = SubResource("SegmentShape2D_ugosp")
+
+[node name="Block3" type="Sprite2D" parent="steptowonka12"]
+position = Vector2(58.499878, 27.249908)
+scale = Vector2(0.19117647, 0.13357806)
+texture = ExtResource("18_aq5ur")
+
+[node name="Skymore" type="Sprite2D" parent="."]
+position = Vector2(4518, -34290)
+scale = Vector2(3.1783853, 6.1816425)
+texture = ExtResource("23_rldbp")
+
+[node name="Skymore2" type="Sprite2D" parent="."]
+position = Vector2(-5767, -34290)
+scale = Vector2(2.917969, 6.1816416)
+texture = ExtResource("23_rldbp")
+
+[node name="RockWall" type="Sprite2D" parent="."]
+position = Vector2(-2539, -160)
+scale = Vector2(0.33333334, 0.29492188)
+texture = ExtResource("25_6qgj7")
+
+[node name="RockWall10" type="Sprite2D" parent="."]
+position = Vector2(-2535.0002, 145.5)
+scale = Vector2(0.3385418, 0.2998047)
+texture = ExtResource("25_6qgj7")
+
+[node name="RockWall11" type="Sprite2D" parent="."]
+position = Vector2(-2027, 141)
+scale = Vector2(0.33333334, 0.29492188)
+texture = ExtResource("25_6qgj7")
+
+[node name="RockWall12" type="Sprite2D" parent="."]
+position = Vector2(-1527, 137)
+scale = Vector2(0.33333334, 0.29492188)
+texture = ExtResource("25_6qgj7")
+
+[node name="RockWall13" type="Sprite2D" parent="."]
+position = Vector2(-1035, 138)
+scale = Vector2(0.33333334, 0.29492188)
+texture = ExtResource("25_6qgj7")
+
+[node name="RockWall14" type="Sprite2D" parent="."]
+position = Vector2(-531.0001, 133)
+scale = Vector2(0.33333334, 0.29492188)
+texture = ExtResource("25_6qgj7")
+
+[node name="RockWall15" type="Sprite2D" parent="."]
+position = Vector2(-25, 139)
+scale = Vector2(0.33333334, 0.29492188)
+texture = ExtResource("25_6qgj7")
+
+[node name="RockWall16" type="Sprite2D" parent="."]
+position = Vector2(473.99997, 139)
+scale = Vector2(0.33333334, 0.29492188)
+texture = ExtResource("25_6qgj7")
+
+[node name="RockWall17" type="Sprite2D" parent="."]
+position = Vector2(977.99994, 138)
+scale = Vector2(0.33333334, 0.29492188)
+texture = ExtResource("25_6qgj7")
+
+[node name="RockWall18" type="Sprite2D" parent="."]
+position = Vector2(1477.9999, 135)
+scale = Vector2(0.33333334, 0.29492188)
+texture = ExtResource("25_6qgj7")
+
+[node name="RockWall2" type="Sprite2D" parent="."]
+position = Vector2(-2027, -160)
+scale = Vector2(0.33333334, 0.29492188)
+texture = ExtResource("25_6qgj7")
+
+[node name="RockWall3" type="Sprite2D" parent="."]
+position = Vector2(-1527.0001, -160)
+scale = Vector2(0.33333334, 0.29492188)
+texture = ExtResource("25_6qgj7")
+
+[node name="RockWall4" type="Sprite2D" parent="."]
+position = Vector2(-1035, -160)
+scale = Vector2(0.33333334, 0.29492188)
+texture = ExtResource("25_6qgj7")
+
+[node name="RockWall5" type="Sprite2D" parent="."]
+position = Vector2(-525.00006, -160)
+scale = Vector2(0.33333334, 0.29492188)
+texture = ExtResource("25_6qgj7")
+
+[node name="RockWall6" type="Sprite2D" parent="."]
+position = Vector2(-14.999954, -160)
+scale = Vector2(0.33333334, 0.29492188)
+texture = ExtResource("25_6qgj7")
+
+[node name="RockWall7" type="Sprite2D" parent="."]
+position = Vector2(477.00006, -160)
+scale = Vector2(0.33333334, 0.29492188)
+texture = ExtResource("25_6qgj7")
+
+[node name="RockWall8" type="Sprite2D" parent="."]
+position = Vector2(944.0001, -160)
+scale = Vector2(0.33333334, 0.29492188)
+texture = ExtResource("25_6qgj7")
+
+[node name="RockWall9" type="Sprite2D" parent="."]
+position = Vector2(1280.0001, -160)
+scale = Vector2(0.33333334, 0.29492188)
+texture = ExtResource("25_6qgj7")
+
+[node name="PauseMenu" parent="." instance=ExtResource("26_66r12")]
+
+[connection signal="body_entered" from="lavakill" to="lavakill" method="_on_body_entered"]

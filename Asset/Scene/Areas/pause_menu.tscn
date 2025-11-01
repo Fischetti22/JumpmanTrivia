@@ -1,0 +1,79 @@
+[gd_scene load_steps=6 format=3 uid="uid://c384tl71cgqeo"]
+
+[ext_resource type="Script" uid="uid://dx0mgf336eeqg" path="res://Asset/Script/PauseMenu.gd" id="1_haetv"]
+[ext_resource type="Texture2D" uid="uid://45i6sdoavj0r" path="res://Asset/Sprites/pause menu.png" id="2_q3efq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_haetv"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_q3efq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xmgoo"]
+
+[node name="PauseMenu" type="CanvasLayer"]
+script = ExtResource("1_haetv")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="Control"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_q3efq")
+
+[node name="ResumeBtn" type="Button" parent="Control"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 6.55
+anchor_top = 9.700001
+anchor_right = 19.675001
+anchor_bottom = 12.250001
+offset_top = -3.0517578e-05
+offset_right = -6.1035156e-05
+offset_bottom = -3.0517578e-05
+theme_override_styles/normal = SubResource("StyleBoxEmpty_haetv")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_q3efq")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_xmgoo")
+
+[node name="LastSafeBtn" type="Button" parent="Control"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 6.55
+anchor_top = 14.825001
+anchor_right = 19.675001
+anchor_bottom = 17.675001
+offset_right = -6.1035156e-05
+offset_bottom = -6.1035156e-05
+theme_override_styles/normal = SubResource("StyleBoxEmpty_haetv")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_q3efq")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_xmgoo")
+
+[node name="MainMenuBtn" type="Button" parent="Control"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 6.55
+anchor_top = 19.675001
+anchor_right = 19.675001
+anchor_bottom = 22.875002
+offset_top = -6.1035156e-05
+offset_right = -6.1035156e-05
+offset_bottom = -6.1035156e-05
+theme_override_styles/normal = SubResource("StyleBoxEmpty_haetv")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_q3efq")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_xmgoo")
+
+[node name="ExitBtn" type="Button" parent="Control"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 5.925
+anchor_top = 24.675001
+anchor_right = 19.675001
+anchor_bottom = 28.075
+offset_top = -6.1035156e-05
+offset_right = -6.1035156e-05
+theme_override_styles/normal = SubResource("StyleBoxEmpty_haetv")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_q3efq")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_xmgoo")

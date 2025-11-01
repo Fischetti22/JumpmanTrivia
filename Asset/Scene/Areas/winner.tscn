@@ -1,0 +1,54 @@
+[gd_scene load_steps=6 format=3 uid="uid://demotpy6qnc2p"]
+
+[ext_resource type="Script" uid="uid://rcs0hmgq5mpo" path="res://Asset/Script/winner.gd" id="1_4hawg"]
+[ext_resource type="Texture2D" uid="uid://ceh6myeuo3ctu" path="res://Asset/Sprites/winnner.png" id="2_3rtud"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_phc58"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ainok"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5ik7a"]
+
+[node name="CanvasLayer" type="CanvasLayer"]
+script = ExtResource("1_4hawg")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="Control"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_3rtud")
+
+[node name="Playagain" type="Button" parent="Control"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 4.3830004
+anchor_top = 13.965001
+anchor_right = 19.675001
+anchor_bottom = 17.675001
+offset_left = -13.320007
+offset_top = -13.600037
+offset_right = -6.1035156e-05
+offset_bottom = 16.999939
+theme_override_styles/normal = SubResource("StyleBoxEmpty_phc58")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ainok")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_5ik7a")
+
+[node name="ExitBtn" type="Button" parent="Control"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 4.375
+anchor_top = 19.900002
+anchor_right = 19.675001
+anchor_bottom = 24.275002
+offset_top = -6.1035156e-05
+offset_right = -6.1035156e-05
+offset_bottom = -6.1035156e-05
+theme_override_styles/normal = SubResource("StyleBoxEmpty_phc58")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ainok")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_5ik7a")

@@ -1,0 +1,326 @@
+{
+  "config": {
+	"trigger_block_interval": 10,
+	"on_correct": {
+	  "create_safe_spot": true,
+	  "maintain_multiplier": true
+	},
+	"on_wrong": {
+	  "move_to_previous_safe_spot": 1
+	}
+  },
+  "questions": [
+	{
+	  "text": "What is the plural of 'book'?",
+	  "choices": ["Bookes", "Books", "Book", "Bookies"],
+	  "correct_idx": 1,
+	  "difficulty": "easy"
+	},
+	{
+	  "text": "Which word in 'The cat ran quickly' is the adverb?",
+	  "choices": ["cat", "ran", "quickly", "the"],
+	  "correct_idx": 2,
+	  "difficulty": "easy"
+	},
+	{
+	  "text": "Who wrote 'Cinderella'?",
+	  "choices": ["Charles Perrault", "Brothers Grimm", "Hans Andersen", "Disney"],
+	  "correct_idx": 0,
+	  "difficulty": "easy"
+	},
+	{
+	  "text": "In 'The Three Little Pigs,' strongest house built from?",
+	  "choices": ["Straw", "Sticks", "Bricks", "Sand"],
+	  "correct_idx": 2,
+	  "difficulty": "easy"
+	},
+	{
+	  "text": "In a novel, what is the setting?",
+	  "choices": ["Conflict", "Time and place", "Characters", "Theme"],
+	  "correct_idx": 1,
+	  "difficulty": "easy"
+	},
+	{
+	  "text": "In 'Romeo and Juliet,' Juliet’s cousin?",
+	  "choices": ["Mercutio", "Tybalt", "Benvolio", "Paris"],
+	  "correct_idx": 1,
+	  "difficulty": "medium"
+	},
+	{
+	  "text": "What is the climax of a story?",
+	  "choices": ["Beginning", "Turning point", "Ending", "Character intro"],
+	  "correct_idx": 1,
+	  "difficulty": "medium"
+	},
+	{
+	  "text": "Who wrote 'Pride and Prejudice'?",
+	  "choices": ["Bronte", "Austen", "Dickens", "Shakespeare"],
+	  "correct_idx": 1,
+	  "difficulty": "medium"
+	},
+	{
+	  "text": "What is a 'foil' character?",
+	  "choices": ["Comic relief", "Contrasts another", "Villain", "Hero"],
+	  "correct_idx": 1,
+	  "difficulty": "medium"
+	},
+	{
+	  "text": "In 'The Odyssey,' Odysseus’s wife?",
+	  "choices": ["Penelope", "Athena", "Helen", "Andromache"],
+	  "correct_idx": 0,
+	  "difficulty": "hard"
+	},
+	{
+	  "text": "What is 'stream of consciousness'?",
+	  "choices": ["Dream writing", "Inner thoughts flow", "Poetry", "Essay"],
+	  "correct_idx": 1,
+	  "difficulty": "hard"
+	},
+	{
+	  "text": "Who wrote 'Ulysses'?",
+	  "choices": ["Tolkien", "Joyce", "Homer", "Austen"],
+	  "correct_idx": 1,
+	  "difficulty": "hard"
+	},
+	{
+	  "text": "What is 'intertextuality'?",
+	  "choices": ["Text formatting", "Reference to other texts", "Plagiarism", "Editing"],
+	  "correct_idx": 1,
+	  "difficulty": "very_hard"
+	},
+	{
+	  "text": "7+5=?",
+	  "choices": ["11", "12", "13", "14"],
+	  "correct_idx": 1,
+	  "difficulty": "easy"
+	},
+	{
+	  "text": "9×6=?",
+	  "choices": ["52", "53", "54", "55"],
+	  "correct_idx": 2,
+	  "difficulty": "easy"
+	},
+	{
+	  "text": "20 ÷ 4=?",
+	  "choices": ["4", "5", "6", "7"],
+	  "correct_idx": 1,
+	  "difficulty": "easy"
+	},
+	{
+	  "text": "Area of 8×3 rectangle?",
+	  "choices": ["11", "16", "24", "32"],
+	  "correct_idx": 2,
+	  "difficulty": "easy"
+	},
+	{
+	  "text": "√81=?",
+	  "choices": ["7", "8", "9", "10"],
+	  "correct_idx": 2,
+	  "difficulty": "easy"
+	},
+	{
+	  "text": "Solve 2x+5=15",
+	  "choices": ["3", "4", "5", "6"],
+	  "correct_idx": 2,
+	  "difficulty": "medium"
+	},
+	{
+	  "text": "Slope of y=3x+2?",
+	  "choices": ["2", "3", "4", "5"],
+	  "correct_idx": 1,
+	  "difficulty": "medium"
+	},
+	{
+	  "text": "d/dx(x²)?",
+	  "choices": ["x", "2x", "x²", "2"],
+	  "correct_idx": 1,
+	  "difficulty": "medium"
+	},
+	{
+	  "text": "∫2x dx?",
+	  "choices": ["x²+C", "2x+C", "x³+C", "lnx"],
+	  "correct_idx": 0,
+	  "difficulty": "medium"
+	},
+	{
+	  "text": "Det of [[2,3],[1,4]]?",
+	  "choices": ["5", "6", "7", "8"],
+	  "correct_idx": 0,
+	  "difficulty": "hard"
+	},
+	{
+	  "text": "Eigenvalues of [[2,1],[1,2]]?",
+	  "choices": ["1 and 3", "2 and 4", "0 and 2", "3 and 5"],
+	  "correct_idx": 0,
+	  "difficulty": "hard"
+	},
+	{
+	  "text": "Taylor series e^x up to x³?",
+	  "choices": ["1+x+x²/2+x³/6", "1+x²/2", "x+x²/2", "1+x"],
+	  "correct_idx": 0,
+	  "difficulty": "hard"
+	},
+	{
+	  "text": "Sequence {aₙ} converges means?",
+	  "choices": ["aₙ always 0", "Terms grow", "Approaches a limit L", "Infinite"],
+	  "correct_idx": 2,
+	  "difficulty": "very_hard"
+	},
+	{
+	  "text": "Planet we live on?",
+	  "choices": ["Mars", "Earth", "Venus", "Jupiter"],
+	  "correct_idx": 1,
+	  "difficulty": "easy"
+	},
+	{
+	  "text": "Gas humans breathe?",
+	  "choices": ["CO₂", "O₂", "N₂", "H₂"],
+	  "correct_idx": 1,
+	  "difficulty": "easy"
+	},
+	{
+	  "text": "Freezing point of water °C?",
+	  "choices": ["-1", "0", "1", "100"],
+	  "correct_idx": 1,
+	  "difficulty": "easy"
+	},
+	{
+	  "text": "Organ pumps blood?",
+	  "choices": ["Lungs", "Heart", "Brain", "Liver"],
+	  "correct_idx": 1,
+	  "difficulty": "easy"
+	},
+	{
+	  "text": "Symbol for Gold?",
+	  "choices": ["Ag", "Au", "Pb", "Pt"],
+	  "correct_idx": 1,
+	  "difficulty": "easy"
+	},
+	{
+	  "text": "Energy in food?",
+	  "choices": ["Kinetic", "Thermal", "Chemical", "Nuclear"],
+	  "correct_idx": 2,
+	  "difficulty": "medium"
+	},
+	{
+	  "text": "Newton’s 2nd Law?",
+	  "choices": ["F=ma", "E=mc²", "p=mv", "a=v/t"],
+	  "correct_idx": 0,
+	  "difficulty": "medium"
+	},
+	{
+	  "text": "Gravity near Earth?",
+	  "choices": ["1", "9.8", "20", "32"],
+	  "correct_idx": 1,
+	  "difficulty": "medium"
+	},
+	{
+	  "text": "Powerhouse of cell?",
+	  "choices": ["Nucleus", "Mitochondria", "Ribosome", "Chloroplast"],
+	  "correct_idx": 1,
+	  "difficulty": "medium"
+	},
+	{
+	  "text": "pH of neutral solution?",
+	  "choices": ["5", "6", "7", "8"],
+	  "correct_idx": 2,
+	  "difficulty": "hard"
+	},
+	{
+	  "text": "Process: sunlight→energy?",
+	  "choices": ["Respiration", "Photosynthesis", "Digestion", "Fusion"],
+	  "correct_idx": 1,
+	  "difficulty": "hard"
+	},
+	{
+	  "text": "Heisenberg’s principle?",
+	  "choices": ["Know pos+momentum", "Cannot know pos+momentum", "Know time+energy", "None"],
+	  "correct_idx": 1,
+	  "difficulty": "hard"
+	},
+	{
+	  "text": "General vs Special Relativity?",
+	  "choices": ["Special=gravity", "General=inertia", "Special=const motion, General=gravity", "Same"],
+	  "correct_idx": 2,
+	  "difficulty": "very_hard"
+	},
+	{
+	  "text": "Seesaw = which simple machine?",
+	  "choices": ["Lever", "Pulley", "Wheel", "Inclined plane"],
+	  "correct_idx": 0,
+	  "difficulty": "easy"
+	},
+	{
+	  "text": "Pulley does what?",
+	  "choices": ["Change force dir", "Create energy", "Add friction", "Do nothing"],
+	  "correct_idx": 0,
+	  "difficulty": "easy"
+	},
+	{
+	  "text": "Ohm’s Law relates?",
+	  "choices": ["V,I,R", "F=ma", "Torque", "Energy"],
+	  "correct_idx": 0,
+	  "difficulty": "easy"
+	},
+	{
+	  "text": "Unit of resistance?",
+	  "choices": ["Volt", "Amp", "Ohm", "Watt"],
+	  "correct_idx": 2,
+	  "difficulty": "easy"
+	},
+	{
+	  "text": "Golden Gate Bridge type?",
+	  "choices": ["Beam", "Suspension", "Arch", "Truss"],
+	  "correct_idx": 1,
+	  "difficulty": "medium"
+	},
+	{
+	  "text": "Purpose of foundation?",
+	  "choices": ["Decoration", "Distribute loads", "Stop rain", "Heating"],
+	  "correct_idx": 1,
+	  "difficulty": "medium"
+	},
+	{
+	  "text": "CAD stands for?",
+	  "choices": ["Computer-Aided Design", "Central Angle Draft", "Circuit Analysis", "Control Adjustment"],
+	  "correct_idx": 0,
+	  "difficulty": "medium"
+	},
+	{
+	  "text": "Torque is?",
+	  "choices": ["Force", "Rotational force", "Energy", "Speed"],
+	  "correct_idx": 1,
+	  "difficulty": "medium"
+	},
+	{
+	  "text": "First Law of Thermodynamics?",
+	  "choices": ["Energy destroyed", "Energy created", "Energy conserved", "Energy infinite"],
+	  "correct_idx": 2,
+	  "difficulty": "hard"
+	},
+	{
+	  "text": "Function of transistor?",
+	  "choices": ["Amplify/switch", "Resistor", "Store charge", "LED"],
+	  "correct_idx": 0,
+	  "difficulty": "hard"
+	},
+	{
+	  "text": "FEA used for?",
+	  "choices": ["Stress/heat sim", "Finance", "Fluid flow", "None"],
+	  "correct_idx": 0,
+	  "difficulty": "hard"
+	},
+	{
+	  "text": "Feedback loop is?",
+	  "choices": ["Output adjusts input", "No change", "Open loop", "Noise"],
+	  "correct_idx": 0,
+	  "difficulty": "hard"
+	},
+	{
+	  "text": "Euler’s critical load formula use?",
+	  "choices": ["Predict buckling", "Voltage", "Current", "Force"],
+	  "correct_idx": 0,
+	  "difficulty": "very_hard"
+	}
+  ]
+}
